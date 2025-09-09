@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+    <body>
+    <p>SETTING A DEFAULT VALE TO A FUNCTION PARAMETER.</p>
+    <p id="demo"></p>
+    <script>
+        function myfunction(x, y) {
+            if (y=== undefined) {
+                y = 2;
+            }
+        return x * y ;    
+        }
+        document.getElementById("demo").innerHTML = myfunction(5);
+    </script>    
+    </body>
+</html>
